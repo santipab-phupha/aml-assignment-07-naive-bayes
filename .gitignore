@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.dist/
+.env
+.env.*
+history*.csv
+cpt.csv
